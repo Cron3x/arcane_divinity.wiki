@@ -1,4 +1,1 @@
-
-Hello
-How to play
-Integrate in to your mod
+[Ea Sword](https://github.com/Cron3x/arcane_divinity/wiki/How-to-Play:-Ea-Sword)
